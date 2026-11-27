@@ -1,0 +1,8 @@
+{"seq":1,"observed":0,"kind":"round","payload":{"id":"R1","start":0,"end":30,"publish":35,"duration":8,"grace":3,"currency":"F"}}
+{"seq":2,"observed":0,"kind":"cap","payload":{"round":"R1","pool":"AX","limit":600}}
+{"seq":3,"observed":0,"kind":"credit","payload":{"id":"dep","currency":"F","amount":600}}
+{"seq":4,"observed":1,"kind":"position","payload":{"id":"V","pool":"AX","owner":"w1","size":30,"start":1}}
+{"seq":5,"observed":3,"kind":"position","payload":{"id":"W","pool":"AX","owner":"w2","size":20,"start":3}}
+{"seq":6,"observed":13,"kind":"transfer","payload":{"id":"W","to":"w3","effective":13}}
+{"seq":7,"observed":20,"kind":"exit","payload":{"id":"V","move":"","pool":"AX","effective":20}}
+{"seq":8,"observed":35,"kind":"publish","payload":{"round":"R1","pool":"AX","version":1}}

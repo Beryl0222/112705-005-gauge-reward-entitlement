@@ -1,0 +1,67 @@
+{
+  "round": {
+    "id": "s",
+    "start": "i",
+    "end": "i",
+    "publish": "i",
+    "duration": "i",
+    "grace": "i",
+    "currency": "s"
+  },
+  "cap": {
+    "round": "s",
+    "pool": "s",
+    "limit": "i"
+  },
+  "credit": {
+    "id": "s",
+    "currency": "s",
+    "amount": "i"
+  },
+  "position": {
+    "id": "s",
+    "pool": "s",
+    "owner": "s",
+    "size": "i",
+    "start": "i"
+  },
+  "transfer": {
+    "id": "s",
+    "to": "s",
+    "effective": "i"
+  },
+  "exit": {
+    "id": "s",
+    "move": "s",
+    "pool": "s",
+    "effective": "i"
+  },
+  "arrive": {
+    "id": "s",
+    "move": "s",
+    "pool": "s",
+    "branch": "s",
+    "effective": "i"
+  },
+  "chain": {
+    "move": "s",
+    "branch": "s"
+  },
+  "publish": {
+    "round": "s",
+    "pool": "s",
+    "version": "i"
+  },
+  "claim": {
+    "id": "s",
+    "round": "s",
+    "pool": "s",
+    "version": "i",
+    "wallet": "s"
+  },
+  "paid": {
+    "claim": "s",
+    "transfer": "s",
+    "amount": "i"
+  }
+}
